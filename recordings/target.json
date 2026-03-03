@@ -1,0 +1,183 @@
+{
+  "name": "SwitchTab_01",
+  "aut": "AUT_21",
+  "userActivityList": [
+    {
+      "SessionId": "",
+      "SessionName": "",
+      "AUTName": "",
+      "Published": false,
+      "IsVerifiedText": false,
+      "IsVerifiedValue": false,
+      "IsVerifiedElement": false,
+      "IsExtractText": false,
+      "IsVerifiedImage": false,
+      "Oid": 0,
+      "SequenceNumber": 1,
+      "Action": "click",
+      "Field": {
+        "Id": "",
+        "TagName": "BUTTON",
+        "NodeName": "BUTTON",
+        "NodeValue": "",
+        "ClassName": "MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textWhite MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorWhite MuiButton-disableElevation MuiButton-root MuiButton-text MuiButton-textWhite MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorWhite MuiButton-disableElevation css-1wtwzt1",
+        "TextContent": "Sign in",
+        "Data": "Sign in",
+        "Type": "button",
+        "Role": "",
+        "Name": "",
+        "Value": "",
+        "Placeholder": "",
+        "ShadowRoot": false,
+        "LabelForElement": "",
+        "InnerHTML": "Sign in\u003Cspan class=\u0022MuiTouchRipple-root css-w0pj6f\u0022\u003E\u003Cspan class=\u0022css-19ri5qq MuiTouchRipple-ripple MuiTouchRipple-rippleVisible\u0022 style=\u0022width: 133.462px; height: 133.462px; top: -45.7308px; left: -44.7308px;\u0022\u003E\u003Cspan class=\u0022MuiTouchRipple-child MuiTouchRipple-childLeaving\u0022\u003E\u003C/span\u003E\u003C/span\u003E\u003C/span\u003E",
+        "OuterHTML": "\u003Cbutton class=\u0022MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textWhite MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorWhite MuiButton-disableElevation MuiButton-root MuiButton-text MuiButton-textWhite MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorWhite MuiButton-disableElevation css-1wtwzt1\u0022 tabindex=\u00220\u0022 type=\u0022button\u0022\u003ESign in\u003Cspan class=\u0022MuiTouchRipple-root css-w0pj6f\u0022\u003E\u003Cspan class=\u0022css-19ri5qq MuiTouchRipple-ripple MuiTouchRipple-rippleVisible\u0022 style=\u0022width: 133.462px; height: 133.462px; top: -45.7308px; left: -44.7308px;\u0022\u003E\u003Cspan class=\u0022MuiTouchRipple-child MuiTouchRipple-childLeaving\u0022\u003E\u003C/span\u003E\u003C/span\u003E\u003C/span\u003E\u003C/button\u003E",
+        "Parent1OuterHTML": "",
+        "Parent2OuterHTML": "",
+        "Parent3OuterHTML": "",
+        "AbsoluteXPath": "",
+        "NodeType": 1,
+        "Href": "",
+        "SeLocators": [
+          {
+            "type": "CssSelector_Attribute",
+            "value": "button[class=\u0027MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textWhite MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorWhite MuiButton-disableElevation MuiButton-root MuiButton-text MuiButton-textWhite MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorWhite MuiButton-disableElevation css-1wtwzt1\u0027]",
+            "precedence": 1
+          },
+          {
+            "type": "CssSelector_Attribute",
+            "value": "[class=\u0027MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textWhite MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorWhite MuiButton-disableElevation MuiButton-root MuiButton-text MuiButton-textWhite MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorWhite MuiButton-disableElevation css-1wtwzt1\u0027]",
+            "precedence": 2
+          },
+          {
+            "type": "XPath",
+            "value": "//button[@class=\u0027MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-textWhite MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorWhite MuiButton-disableElevation MuiButton-root MuiButton-text MuiButton-textWhite MuiButton-sizeMedium MuiButton-textSizeMedium MuiButton-colorWhite MuiButton-disableElevation css-1wtwzt1\u0027]",
+            "precedence": 3
+          },
+          {
+            "type": "XPath",
+            "value": "//button[contains(text(), \u0027Sign in\u0027)]",
+            "precedence": 4
+          },
+          {
+            "type": "XPath",
+            "value": "//button",
+            "precedence": 5
+          },
+          {
+            "type": "XPath",
+            "value": "//button[@type=\u0027button\u0027]",
+            "precedence": 6
+          }
+        ],
+        "ParentElement": null,
+        "MeaningfulName": "Sign in",
+        "uuid": "74a9b908-8041-434d-953a-f5eb007514b1"
+      },
+      "Screen": {
+        "Url": "https://saucelabs.com/",
+        "Title": "Sauce Labs: Cross Browser Testing, Selenium Testing \u0026 Mobile Testing",
+        "Document": ""
+      },
+      "AdditionalInfo": null,
+      "ActionDescription": "Clicked on: Sign in",
+      "ActionType": 0
+    },
+    {
+      "SessionId": "",
+      "SessionName": "",
+      "AUTName": "",
+      "Published": false,
+      "IsVerifiedText": false,
+      "IsVerifiedValue": false,
+      "IsVerifiedElement": false,
+      "IsExtractText": false,
+      "IsVerifiedImage": false,
+      "Oid": 0,
+      "SequenceNumber": 2,
+      "Action": "switch tab",
+      "Field": {
+        "Id": "",
+        "TagName": "",
+        "NodeName": "",
+        "NodeValue": "",
+        "ClassName": "",
+        "TextContent": "",
+        "Data": "1\u003E{{Clicked on: Sign in}}",
+        "Type": "",
+        "Role": "",
+        "Name": "",
+        "Value": "",
+        "Placeholder": "",
+        "ShadowRoot": false,
+        "LabelForElement": "",
+        "InnerHTML": "",
+        "OuterHTML": "",
+        "Parent1OuterHTML": "",
+        "Parent2OuterHTML": "",
+        "Parent3OuterHTML": "",
+        "AbsoluteXPath": "",
+        "NodeType": 0,
+        "Href": "",
+        "SeLocators": null,
+        "ParentElement": null,
+        "MeaningfulName": null,
+        "uuid": "b737fdaf-f89a-4101-8e4d-fddf77bb15b1"
+      },
+      "Screen": {
+        "Url": "https://accounts.saucelabs.com/",
+        "Title": "",
+        "Document": ""
+      },
+      "AdditionalInfo": null,
+      "ActionDescription": "switch tab",
+      "ActionType": 3
+    },
+    {
+      "SessionId": "",
+      "SessionName": "",
+      "AUTName": "",
+      "Published": false,
+      "IsVerifiedText": false,
+      "IsVerifiedValue": false,
+      "IsVerifiedElement": false,
+      "IsExtractText": false,
+      "IsVerifiedImage": false,
+      "Oid": 0,
+      "SequenceNumber": 3,
+      "Action": "switch tab",
+      "Field": {
+        "Id": "",
+        "TagName": "",
+        "NodeName": "",
+        "NodeValue": "",
+        "ClassName": "",
+        "TextContent": "",
+        "Data": "0\u003E{{openBrowser}}",
+        "Type": "",
+        "Role": "",
+        "Name": "",
+        "Value": "",
+        "Placeholder": "",
+        "ShadowRoot": false,
+        "LabelForElement": "",
+        "InnerHTML": "",
+        "OuterHTML": "",
+        "Parent1OuterHTML": "",
+        "Parent2OuterHTML": "",
+        "Parent3OuterHTML": "",
+        "AbsoluteXPath": "",
+        "NodeType": 0,
+        "Href": "",
+        "SeLocators": null,
+        "ParentElement": null,
+        "MeaningfulName": null,
+        "uuid": "c8abdfec-839d-4eaf-9e19-e591aaf918a5"
+      },
+      "Screen": null,
+      "AdditionalInfo": null,
+      "ActionDescription": "",
+      "ActionType": 3
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+/* Dark Mode (Default) */
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(94, 234, 212, 0.05), transparent 35%),
+    radial-gradient(circle at 80% 0%, rgba(129, 140, 248, 0.08), transparent 30%),
+    radial-gradient(circle at 50% 80%, rgba(236, 72, 153, 0.06), transparent 30%),
+    #0b1220;
+  color: #e2e8f0;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Light Mode */
+html.light {
+  color-scheme: light;
+}
+
+html.light body {
+  background: radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.05), transparent 35%),
+    radial-gradient(circle at 80% 0%, rgba(139, 92, 246, 0.08), transparent 30%),
+    radial-gradient(circle at 50% 80%, rgba(236, 72, 153, 0.06), transparent 30%),
+    #f8fafc;
+  color: #1e293b;
+}
+
+html.light {
+  --tw-text-opacity: 1;
+  color: rgb(30 41 59 / var(--tw-text-opacity));
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #475569 rgba(255, 255, 255, 0.06);
+}
+
+html.light * {
+  scrollbar-color: #cbd5e1 rgba(0, 0, 0, 0.06);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+html.light *::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 9999px;
+}
+
+html.light *::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+/* Login Page Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    transform: translateX(-4px);
+  }
+  20%, 40%, 60%, 80% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+

@@ -1,0 +1,22 @@
+[
+  {
+    "type": "click",
+    "selector": "a",
+    "url": "https://example.com/"
+  },
+  {
+    "type": "click",
+    "selector": "a",
+    "url": "https://www.iana.org/help/example-domains"
+  },
+  {
+    "type": "click",
+    "selector": "a",
+    "url": "https://www.iana.org/domains"
+  },
+  {
+    "type": "click",
+    "selector": "a",
+    "url": "https://www.iana.org/protocols"
+  }
+]
